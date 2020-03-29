@@ -1,1 +1,2 @@
 PowerPoint for AI Demystified and Talent Wars. 
+<iframe src="https://onedrive.live.com/embed?cid=2D07F5043DA09852&resid=2D07F5043DA09852%2186318&authkey=AP8N-WYYWKtzvDk&em=2" width="402" height="327" frameborder="0" scrolling="no"></iframe>
